@@ -2,9 +2,9 @@
 
 Claude Code often pauses mid-task to ask for permission or finishes silently — so you sit there waiting, not knowing it needs you. This tutorial sets up a sound + banner alert whenever that happens, using `terminal-notifier` + hooks in `~/.claude/settings.json`.
 
-Simple notification:
-<img width="346" height="58" alt="image" src="https://github.com/user-attachments/assets/5b08e410-5635-48dc-a62a-df681c5bdb69" />
+Simple notification with sound:
 
+<img width="370" height="80" alt="image" src="https://github.com/user-attachments/assets/168dca17-06a5-403f-ba74-705f0a2fa18b" />
 
 ## 1. Install `terminal-notifier`
 
